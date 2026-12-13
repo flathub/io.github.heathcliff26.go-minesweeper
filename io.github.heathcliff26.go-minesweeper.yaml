@@ -20,8 +20,8 @@ modules:
     sources:
       - type: git
         url: https://github.com/heathcliff26/go-minesweeper
-        tag: v0.12.2
-        commit: 168fd9648992cd771a9b2532ed961f365070f2de
+        tag: v0.12.3
+        commit: a3805ef7715f07c2078e297ea001d0e066dc76e2
         x-checker-data:
           type: git
           tag-pattern: ^v([\d.]+)$
